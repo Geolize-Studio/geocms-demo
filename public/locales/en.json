@@ -1,0 +1,28 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "logout": "Log out",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "back": "Back",
+    "loading": "Loading..."
+  },
+  "home": {
+    "title": "Home",
+    "subtitle": "Welcome to our platform",
+    "cta": "Get started"
+  },
+  "auth": {
+    "login": "Sign in",
+    "register": "Create account",
+    "forgotPassword": "Forgot your password?",
+    "resetPassword": "Reset password"
+  },
+  "errors": {
+    "notFound": "Page not found",
+    "serverError": "Something went wrong",
+    "unauthorized": "You are not authorized"
+  }
+}
